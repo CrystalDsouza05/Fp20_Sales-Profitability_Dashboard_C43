@@ -287,30 +287,19 @@ Slicers: Season, Category, Discount Depth.
 
 ---
 
-## Run it yourself
-
-1. Download the dataset from the challenge page and open the `.pbix`.
-2. Install the ZoomCharts Drill Down PRO visuals from AppSource and apply a ZoomCharts licence.
-3. Check the three decimal columns noted under **Data model**.
-
-> **Licence key:** the theme file may contain a personal ZoomCharts licence key. Remove that entry before publishing the theme or any file from this repository.
-
----
-
 ## Repository structure
 
 ```
-/
 ├── README.md
 ├── ProfitLeak.pbix
 ├── theme/
 │   └── Profit_Leak_Dark_Theme.json   (licence key removed)
-├── tmdl/
-│   └── key_measures.tmdl
-├── images/
-│   ├── page1.png
-│   └── page2.png
-└── data/                             (only if the challenge terms allow sharing)
+├── Excel/
+│   └── DAX_MEASURES.xlsx
+├── pdf/
+│   ├── Crystal_FP20_Sales&Profitability_DB_C43.pdf
+└── data/
+│   ├── Sales_Profitability_Discount_Effectiveness_Challenge_Dataset.xlsx
 ```
 
 ---
