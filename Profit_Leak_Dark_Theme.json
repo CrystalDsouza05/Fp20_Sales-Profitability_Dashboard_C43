@@ -96,17 +96,6 @@
             },
             "fontSize": 13
           }
-        ],
-        "paid": [
-          {
-            "show": true
-          }
-        ],
-        "license": [
-          {
-            "key": "ZoomCharts Drill Down Visuals Trial (valid until: 2027-01-11);PBI-tc3n1rl2c#IWfsKtdm0DeecQSt2r5vKaurMYfX8M5JIWt2oDGZSG3ojMmmuhkPdq/8SMcDzMt/sOzC+AeE+2glbX59qfxZEkRCu/E97opiUhx0P30HdeElJWtaH/EEIap9g62JJD1XCTb50IJkD/UZwEmk3VR1BkXmUBYS/pdzm75lL1wQWsKVG2",
-            "hash": "Z8yGBb8hM5ZL5DLWbBJJY/ITkE3p5osaiUb0BDfMMsK/Jdu0N6QXgZL9j+fzGXFUQkcw0obTLSCh8hCzGv2ZDEFHUlcdm7M6qYJvWqYoSSKtMgSCIneG85l9iLH67cNuRDaBcjBuITWX07gUiYKreVQio++G6vHoljyk0T9w=="
-          }
         ]
       }
     },
