@@ -2,11 +2,13 @@
 
 A two-page Power BI report built for the **FP20 Analytics x ZoomCharts Challenge 43**. It follows one question: *we are selling plenty, so where is the profit going, and are discounts and campaigns worth it?*
 
-> **Live report:** `[add your Power BI publish-to-web link]`
-> **Author:** Crystal | [LinkedIn](add-your-profile-link)
+> **Live report:** [The Profit Leak | Sales Profitability & Discount Effectiveness](https://app.powerbi.com/view?r=eyJrIjoiOGI4MGQ2NWItZjEzYS00NGQwLWE1OTYtMWI2ZmE1N2UwYTU5IiwidCI6IjQ2NTRiNmYxLTBlNDctNDU3OS1hOGExLTAyZmU5ZDk0M2M3YiIsImMiOjl9)
 
-![Page 1](images/page1.png)
-![Page 2](images/page2.png)
+> **Author:** Crystal | [LinkedIn](https://www.linkedin.com/in/crystal-andrea-dsouza-641196286)
+
+Page 1: Profit Overview <img width="1674" height="936" alt="image" src="https://github.com/user-attachments/assets/9c698582-0ccc-42e3-8bfc-ff55570c3108"/>
+
+Page 2: Discounts & Campaigns <img width="1674" height="933" alt="image" src="https://github.com/user-attachments/assets/eda10910-3001-44e2-a99b-d01b28c803b9"/>
 
 ---
 
@@ -46,13 +48,8 @@ Synthetic retail data supplied by the challenge. It covers **only the October to
 
 A star schema with one fact table and four dimensions. All relationships are **many-to-one, single direction**.
 
-```mermaid
-erDiagram
-    DimProductTable  ||--o{ FactSalesTable : ProductKey
-    DimCampaignTable ||--o{ FactSalesTable : CampaignKey
-    DimLocationTable ||--o{ FactSalesTable : LocationKey
-    DimDateTable     ||--o{ FactSalesTable : "Date = SaleDate"
-```
+<img width="920" height="724" alt="image" src="https://github.com/user-attachments/assets/1cc12120-90a3-450c-b9b0-8c346e02bee8" />
+
 
 Supporting tables with no relationships:
 
