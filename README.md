@@ -291,7 +291,7 @@ Slicers: Season, Category, Discount Depth.
 
 ```
 ├── README.md
-├── ProfitLeak.pbix
+├── Crystal_FP20_Sales&Profitability_DB_C43.pbix
 ├── theme/
 │   └── Profit_Leak_Dark_Theme.json   (licence key removed)
 ├── Excel/
